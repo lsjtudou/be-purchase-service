@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: be-purchase-service
+
+
+kafka:
+  bootstrap-servers: localhost:9092
+  workflows:
+    - name: initialize
+      input-topic: topic_1
+      processor-name: initialize
+    - name: account-approved
+      input-topic: topic_2
+      processor-name: AccountApproved
+    - name: authorization-approved
+      input-topic: topic_3
+      processor-name: AuthorizationApproved
+
